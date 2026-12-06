@@ -1,5 +1,10 @@
 var e=`# Changes
 
+## [0.12.36] - 2026-12-05
+
+### Changed
+- The links at the bottom of the panel (Enhance Prompt, the version, Settings, Show Logs and Feedback) are centered. In a narrow panel each wrapped row is centered too.
+
 ## [0.12.35] - 2026-11-24
 
 ### Fixed

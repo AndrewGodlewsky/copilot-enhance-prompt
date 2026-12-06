@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "plugin": "enhance-prompt",
-  "version": "0.12.35",
+  "version": "0.12.36",
   "hostProvided": [
     "@github/copilot-sdk",
     "@github/copilot-sdk/extension",
@@ -1200,19 +1200,19 @@
     {
       "path": "com.github.copilot/extensions/enhance-prompt/extension.mjs",
       "bytes": 387392,
-      "sha256": "6849d8a42b56786418a4c2003d4ea935ba66e7e93c7a2acbe7f58b2998d800c7",
+      "sha256": "bed52c8a1bdae08726d7b4374ec2aede9258a74bc4fea6033e7c17e26d036b5b",
       "normalization": "lf"
     },
     {
       "path": "com.github.copilot/extensions/enhance-prompt/web/assets/CHANGELOG.js",
-      "bytes": 40325,
-      "sha256": "d4320e19c06a34de0cc958d654513103b71debc837375462930d1894ee12fae9",
+      "bytes": 40534,
+      "sha256": "666e897449e548de2ad20ea1af37414dca3d0d449b721c9073cb9508b19fc3b0",
       "normalization": "lf"
     },
     {
       "path": "com.github.copilot/extensions/enhance-prompt/web/assets/app.js",
-      "bytes": 556505,
-      "sha256": "84f960e73fee561202be2514430749d95005c0c51e8ad6fac524d16d3ec44d18",
+      "bytes": 556520,
+      "sha256": "4ce195895fb9502d4aa64c381cf7b81228cceed4f0918d5e6570460be37e2cc7",
       "normalization": "lf"
     },
     {
@@ -1260,7 +1260,7 @@
     {
       "path": "plugin.json",
       "bytes": 422,
-      "sha256": "e6bd9e894af1019a0acb1c9747db56019c7934bba579d6fa694d1f267f95c11d",
+      "sha256": "bdaa2269d653268a77b44c779c0fadfe041f4c3c448f7ce0d40d03db13920c07",
       "normalization": "lf"
     }
   ],
@@ -1281,8 +1281,8 @@
   "inputs": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 40289,
-      "sha256": "a547b9491f46a808ff22ade822820fd3de5b65bbffb666f7da99f9192f8c5203",
+      "bytes": 40498,
+      "sha256": "3f5e93e4e05c7cd68e488c8e0212486296f9c1ce22153191c9dd2334925d5a17",
       "normalization": "lf"
     },
     {
@@ -1852,7 +1852,7 @@
     {
       "path": "src/version.ts",
       "bytes": 93,
-      "sha256": "1dcfba72335172f00f1fcf70a07e65e44a889d66e2d78461e51015faff17a051",
+      "sha256": "ad51a3d57b34546ad4e7f2c9537cc4c7768e7e873f1ec008867ab1b846c5537b",
       "normalization": "lf"
     },
     {
@@ -2829,8 +2829,8 @@
     },
     {
       "path": "web/src/footer.tsx",
-      "bytes": 856,
-      "sha256": "5aa7d188b1ae531f39259ea4f7afaf9bedc6d542ff31884bd82145917314546a",
+      "bytes": 871,
+      "sha256": "7cfbffa47fd6d11b4c2d672c214cc7e9232163efda22b1884a1296f97114afb8",
       "normalization": "lf"
     },
     {
